@@ -1,0 +1,7 @@
+{
+  "name": "Remix: World wheels main",
+  "description": "Visualize custom wheels on your car using AI. Upload a photo, pick your style, and see the transformation instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
